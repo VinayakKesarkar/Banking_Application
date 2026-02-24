@@ -1,0 +1,11 @@
+# Twilio Account Settings
+# Find these in your Twilio Console: https://console.twilio.com/
+TWILIO_ACCOUNT_SID=ACxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+TWILIO_AUTH_TOKEN=xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+
+# SMS Settings
+# This must be a real SMS-enabled number from Twilio (E.164 format, e.g., +1234567890)
+TWILIO_FROM_NUMBER=+1234567890
+
+# R2 Settings (if needed for other features)
+# R2_BUCKET=your_bucket_id

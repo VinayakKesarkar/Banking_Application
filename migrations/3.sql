@@ -1,0 +1,1 @@
+ALTER TABLE transactions ADD COLUMN currency VARCHAR(10) DEFAULT 'USD';
